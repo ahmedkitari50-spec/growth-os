@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brandiplex Premium - Hub Officiel</title>
+    <style>
+        :root {
+            --bg-color: #0b0f19;
+            --card-bg: #1e1b4b;
+            --text-color: #f8fafc;
+            --primary: #8b5cf6;
+            --secondary: #ec4899;
+            --accent: #22d3ee;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            max-width: 800px;
+        }
+
+        .logo-container {
+            margin-bottom: 25px;
+        }
+
+        .logo-img {
+            max-width: 220px;
+            height: auto;
+            border-radius: 24px;
+            box-shadow: 0 0 35px rgba(139, 92, 246, 0.6);
+            border: 2px solid var(--primary);
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .logo-img:hover {
+            transform: scale(1.08) rotate(2deg);
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            margin: 15px 0 5px 0;
+            background: linear-gradient(to right, var(--accent), var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #94a3b8;
+            margin-bottom: 10px;
+            letter-spacing: 0.5px;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 90%;
+            margin-bottom: 60px;
+        }
+
+        .announcement-card {
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.15), rgba(236, 72, 153, 0.15));
+            border: 2px solid rgba(236, 72, 153, 0.4);
+            border-radius: 20px;
+            padding: 35px;
+            text-align: center;
+            margin-bottom: 40px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3), 0 0 20px rgba(236, 72, 153, 0.1);
+        }
+
+        .badge {
+            background: linear-gradient(to right, var(--secondary), var(--primary));
+            color: white;
+            padding: 6px 18px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 0.85rem;
+            display: inline-block;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 2px 10px rgba(236, 72, 153, 0.4);
+        }
+
+        .announcement-card h2 {
+            margin: 0 0 15px 0;
+            font-size: 2rem;
+            color: #ffffff;
+        }
+
+        .announcement-card p {
+            color: #cbd5e1;
+            font-size: 1.15rem;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background-color: rgba(30, 27, 75, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 25px;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(5px);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+            box-shadow: 0 12px 24px rgba(34, 211, 238, 0.1);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: var(--accent);
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #94a3b8;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .btn {
+            display: inline-block;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            color: white;
+            text-decoration: none;
+            padding: 14px 35px;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 20px rgba(139, 92, 246, 0.4);
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(139, 92, 246, 0.6);
+            opacity: 0.95;
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 30px;
+            color: #475569;
+            font-size: 0.9rem;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.04);
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <!-- Lien direct vers l'image que vous allez glisser sur GitHub -->
+            <img src="WhatsApp Image 2026-05-31 at 12.15.47.jpeg" alt="Brandiplex Premium Neon Logo" class="logo-img">
+        </div>
+        <h1>Brandiplex Premium</h1>
+        <p class="subtitle">Espace Équipe & Hub de Contenu Officiel</p>
+    </header>
+
+    <div class="container">
+        
+        <!-- Section Annonce Spéciale Podcast -->
+        <div class="announcement-card">
+            <span class="badge">Événement de la semaine</span>
+            <h2>🎙️ Grand Bodaer & Podcast Exclusif</h2>
+            <p>Ce <strong>mardi</strong>, retrouvez l'animatrice <strong>Lamyae</strong> en compagnie de l'influenceur et célèbre streamer marocain <strong>MAHAMAWDA</strong> pour un épisode mémorable rempli de révélations et de défis interactifs !</p>
+            <a href="#" class="btn">Accéder au Live Session</a>
+        </div>
+
+        <!-- Grille de présentation du portail -->
+        <div class="grid">
+            <div class="card">
+                <h3>🚀 Mission de l'Équipe</h3>
+                <p>Propulser nos contenus au niveau supérieur grâce à des concepts innovants, un design futuriste et des interactions de haut niveau avec les plus grands créateurs.</p>
+            </div>
+            
+            <div class="card">
+                <h3>📊 Projets & Rétention</h3>
+                <p>Création et structuration de séquences courtes hautement virales pour TikTok et Reels (dont le tout nouveau concept de défi "Haters" en mode romantique).</p>
+            </div>
+            
+            <div class="card">
+                <h3>🔗 Ressources Internes</h3>
+                <p>Accès centralisé pour toute l'équipe aux scripts de production validés, aux plannings de diffusion en direct, et aux banques d'assets visuels.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        &copy; 2026 Brandiplex Premium • Propulsé fièrement en ligne via GitHub Pages.
+    </footer>
+
+</body>
+</html>
